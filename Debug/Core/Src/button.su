@@ -1,0 +1,6 @@
+button.c:36:6:button_init	16	static
+button.c:57:6:button_reading	16	static
+button.c:126:9:is_button_pressed	16	static
+button.c:139:9:is_button_released	16	static
+button.c:152:9:is_button_pressed_1s	16	static
+button.c:167:9:is_button_pressed_event	16	static

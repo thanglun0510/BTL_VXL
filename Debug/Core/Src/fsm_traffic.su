@@ -1,0 +1,11 @@
+fsm_traffic.c:60:13:state_to_char	16	static
+fsm_traffic.c:70:21:tune_target_to_light	16	static
+fsm_traffic.c:77:13:apply_phase_lights	16	static
+fsm_traffic.c:100:13:lcd_show_auto	56	static
+fsm_traffic.c:109:13:lcd_show_manual	40	static
+fsm_traffic.c:118:13:lcd_show_tuning	56	static
+fsm_traffic.c:138:13:enter_auto_mode	8	static
+fsm_traffic.c:153:13:enter_manual_mode	8	static
+fsm_traffic.c:164:13:enter_tuning_mode	8	static
+fsm_traffic.c:184:6:fsm_traffic_init	8	static
+fsm_traffic.c:193:6:fsm_traffic_run	16	static

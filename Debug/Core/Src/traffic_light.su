@@ -1,0 +1,4 @@
+traffic_light.c:33:16:get_signal_code	16	static
+traffic_light.c:52:6:traffic_init	16	static
+traffic_light.c:64:6:traffic_set	24	static
+traffic_light.c:89:14:traffic_get	16	static

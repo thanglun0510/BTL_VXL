@@ -1,0 +1,8 @@
+dht20.c:12:16:dht20_crc8	24	static
+dht20.c:25:13:dht20_reset_register	32	static
+dht20.c:41:6:dht20_init	24	static
+dht20.c:57:16:dht20_trigger	24	static
+dht20.c:66:16:dht20_read	40	static
+dht20.c:88:9:dht20_get_temp_x10	4	static
+dht20.c:89:9:dht20_get_humi_x10	4	static
+dht20.c:90:16:dht20_get_status	4	static

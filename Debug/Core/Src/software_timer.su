@@ -1,0 +1,5 @@
+software_timer.c:7:6:software_timer_init	16	static
+software_timer.c:17:6:software_timer_run	16	static
+software_timer.c:33:6:setTimer	32	static,ignoring_inline_asm
+software_timer.c:53:9:isTimerExpired	16	static
+software_timer.c:61:6:clearTimer	32	static,ignoring_inline_asm

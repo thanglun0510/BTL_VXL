@@ -1,0 +1,4 @@
+sensor_task.c:15:13:sensor_show	64	static
+sensor_task.c:34:6:sensor_set_display_enabled	16	static
+sensor_task.c:38:6:sensor_force_display	8	static
+sensor_task.c:42:6:sensor_task_run	8	static

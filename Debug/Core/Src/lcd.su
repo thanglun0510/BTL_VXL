@@ -1,0 +1,9 @@
+lcd.c:14:13:lcd_write_nibble	32	static
+lcd.c:20:13:lcd_write_byte	16	static
+lcd.c:25:13:lcd_cmd	16	static
+lcd.c:26:13:lcd_data	16	static
+lcd.c:28:6:lcd_init	16	static
+lcd.c:49:6:lcd_clear	8	static
+lcd.c:54:6:lcd_set_cursor	16	static
+lcd.c:58:6:lcd_print	16	static
+lcd.c:62:6:lcd_print_line	40	static
